@@ -1,1 +1,1 @@
-[[[1.1- 5.7 inch display]]]
+kana

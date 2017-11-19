@@ -1,6 +1,6 @@
 #
 ***
-                            Welcome to the boot2qt wiki!
+                           ##  Welcome to the boot2qt wiki!
 
 ***
 

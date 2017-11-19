@@ -4,6 +4,6 @@
 
 ***
 
-[[a.1) test1]]
+                           [[a.1) test1]]
 
-[[a.2) test1 kana]]
+                           [[a.2) test1 kana]]
